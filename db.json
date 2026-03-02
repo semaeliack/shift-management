@@ -1,0 +1,323 @@
+{
+  "employees": [
+    {
+      "id": "manager1",
+      "name": "Manager 1"
+    },
+    {
+      "id": "manager2",
+      "name": "Manager 2"
+    },
+    {
+      "id": "employee1",
+      "name": "Employee 1"
+    },
+    {
+      "id": "employee2",
+      "name": "Employee 2"
+    },
+    {
+      "id": "employee3",
+      "name": "Employee 3"
+    },
+    {
+      "id": "employee4",
+      "name": "Employee 4"
+    },
+    {
+      "id": "employee5",
+      "name": "Employee 5"
+    }
+  ],
+  "shifts": [
+    {
+      "id": "1",
+      "employeeId": "employee1",
+      "date": "2025-02-28",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "2",
+      "employeeId": "employee2",
+      "date": "2025-02-28",
+      "startTime": "14:00",
+      "endTime": "22:00",
+      "status": "approved"
+    },
+    {
+      "id": "3",
+      "employeeId": "employee3",
+      "date": "2025-03-01",
+      "startTime": "22:00",
+      "endTime": "06:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "4",
+      "employeeId": "manager1",
+      "date": "2025-03-02",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "status": "approved"
+    },
+    {
+      "id": "5",
+      "employeeId": "employee1",
+      "date": "2025-03-03",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "status": "approved"
+    },
+    {
+      "id": "6",
+      "employeeId": "employee4",
+      "date": "2025-03-04",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "status": "approved"
+    },
+    {
+      "id": "d8fc",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-24",
+      "status": "approved"
+    },
+    {
+      "id": "48df",
+      "employeeId": "employee1",
+      "startTime": "00:00",
+      "endTime": "06:00",
+      "date": "2026-03-01",
+      "status": "draft"
+    },
+    {
+      "id": "1acc",
+      "employeeId": "employee1",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "date": "2026-03-05",
+      "status": "draft"
+    },
+    {
+      "id": "a3d3",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-19",
+      "status": "draft"
+    },
+    {
+      "id": "aada",
+      "employeeId": "employee4",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-01",
+      "status": "approved"
+    },
+    {
+      "id": "9a27",
+      "employeeId": "employee3",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-24",
+      "status": "draft"
+    },
+    {
+      "id": "9f41",
+      "employeeId": "employee3",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-04",
+      "status": "cancelled"
+    },
+    {
+      "id": "5614",
+      "employeeId": "employee5",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-01",
+      "status": "cancelled"
+    },
+    {
+      "id": "4bec",
+      "employeeId": "manager2",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-25",
+      "status": "draft"
+    },
+    {
+      "id": "b904",
+      "employeeId": "employee5",
+      "startTime": "05:05",
+      "endTime": "15:04",
+      "date": "2026-02-27",
+      "status": "cancelled"
+    },
+    {
+      "id": "e4fa",
+      "employeeId": "employee4",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-25",
+      "status": "draft"
+    },
+    {
+      "id": "1b70",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-25",
+      "status": "draft"
+    },
+    {
+      "id": "f903",
+      "employeeId": "employee1",
+      "startTime": "00:00",
+      "endTime": "06:00",
+      "date": "2026-02-25",
+      "status": "draft"
+    },
+    {
+      "id": "3291",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-26",
+      "status": "draft"
+    },
+    {
+      "id": "1f6f",
+      "employeeId": "employee2",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-26",
+      "status": "cancelled"
+    },
+    {
+      "id": "2391",
+      "employeeId": "employee3",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-25",
+      "status": "draft"
+    },
+    {
+      "id": "b957",
+      "employeeId": "employee3",
+      "startTime": "17:01",
+      "endTime": "23:04",
+      "date": "2026-02-25",
+      "status": "draft"
+    },
+    {
+      "id": "dc64",
+      "employeeId": "manager2",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-26",
+      "status": "draft"
+    },
+    {
+      "id": "fabb",
+      "employeeId": "employee3",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-28",
+      "status": "draft"
+    },
+    {
+      "id": "3cdf",
+      "employeeId": "employee5",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-11",
+      "status": "approved"
+    },
+    {
+      "id": "37e2",
+      "employeeId": "employee5",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-24",
+      "status": "draft"
+    },
+    {
+      "id": "1203",
+      "employeeId": "employee4",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-04-30",
+      "status": "draft"
+    },
+    {
+      "id": "a36e",
+      "employeeId": "employee2",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-04",
+      "status": "draft"
+    },
+    {
+      "id": "5bb0",
+      "employeeId": "manager1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-04",
+      "status": "cancelled"
+    },
+    {
+      "id": "7045",
+      "employeeId": "employee2",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-03",
+      "status": "draft"
+    },
+    {
+      "id": "9b9d",
+      "employeeId": "employee2",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-02",
+      "status": "draft"
+    },
+    {
+      "id": "737f",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-02-23",
+      "status": "draft"
+    },
+    {
+      "id": "1722",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-04",
+      "status": "draft"
+    },
+    {
+      "id": "8f46",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-03",
+      "status": "draft"
+    },
+    {
+      "id": "8b82",
+      "employeeId": "employee1",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "date": "2026-03-07",
+      "status": "draft"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
